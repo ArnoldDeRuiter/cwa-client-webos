@@ -62,4 +62,6 @@ ssh -tt tvtje 'luna-send -w 60000 -n 8 luna://com.webos.appInstallService/dev/in
 
 ## Rules
 
+- **Central app list:** this app is in `../webos-apps` (one Homebrew Channel repository for all our webOS apps). An hourly job there picks up
+  new releases. When this repo is renamed, removed or made private, update `apps.json` there by hand.
 - Never `git push` — Captain pushes himself.
